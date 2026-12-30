@@ -14,6 +14,11 @@
 - **Clean Rain & Snow** & **No Pumpkin Blur**
 - **Sky & Visuals** subtle adjustments
 
+## Preview
+| Screenshot 1 | Screenshot 2 |
+| :---: | :---: |
+| ![Screenshot 1](Assets/screenshots/screenshot1.png) | ![Screenshot 2](Assets/screenshots/screenshot2.png) |
+
 ## Installation
 1. Download the latest `.zip` file from the [Releases](../../releases/latest) page.
 2. Move it to `.minecraft/resourcepacks`.

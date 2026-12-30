@@ -1,6 +1,10 @@
-# CleanAll
+<div align="center">
+  <img src="Assets/icons/pack.png" alt="CleanAll Logo" width="140" />
+  <h1>CleanAll</h1>
+  <p>Lightweight Minecraft utility & PvP resource pack focused on clean visuals and maximum visibility without changing the vanilla feel.</p>
+</div>
 
-Lightweight Minecraft utility & PvP resource pack focused on clean visuals and maximum visibility without changing the vanilla feel.
+---
 
 ## Included Tweaks
 - **Full Night Vision** (Lightmap-based, Sodium ready)

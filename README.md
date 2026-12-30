@@ -11,6 +11,6 @@ Lightweight Minecraft utility & PvP resource pack focused on clean visuals and m
 - **Sky & Visuals** subtle adjustments
 
 ## Installation
-1. Download `CleanAll-v1.0.zip` from the [Releases](../../releases) tab.
+1. Download the latest `.zip` file from the [Releases](../../releases/latest) page.
 2. Move it to `.minecraft/resourcepacks`.
 3. Enable **CleanAll** in **Options > Resource Packs**.
